@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APPLICATION</title>
+</head>
+<body style="background-color: beige;">
+    <h1 style="text-align: center; background-color: rgb(248, 245, 245); color: rgb(17, 17, 16);">Application Form</h1>
+    <form action="" method="post">
+        <fieldset>
+            <legend style="width:auto;">Personal Information</legend>
+            <input type="text" name="name" id="name" placeholder="Enter your name">
+            <input type="email" name="email" id="email" placeholder="Enter your email">
+            <input type="password" name="password" id="password" placeholder="Enter your password"> 
+            <input type="number" name="number" id="number" placeholder="Enter your age">
+            <input type="tel" name="phone" id="phone" placeholder="Enter your phone number" minlength="10">
+        </fieldset>
+        <fieldset>
+            <legend style="width:auto;">Select Gender</legend>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="other" value="other">
+            <label for="other">Other</label><br><br> 
+        </fieldset>
+        <fieldset>
+            <legend style="width:auto;">Select Hobbies</legend>            
+            <input type="checkbox" name="hobbies" id="hobby1" value="reading">
+            <label for="hobby1">Reading</label>     
+            <input type="checkbox" name="hobbies" id="hobby2" value="traveling">
+            <label for="hobby2">Traveling</label>   
+            <input type="checkbox" name="hobbies" id="hobby3" value="sports">
+            <label for="hobby3">Sports</label><br><br>
+            <input type="checkbox" name="hobbies" id="hobby4" value="music">
+            <label for="hobby4">Music</label>
+            <input type="checkbox" name="hobbies" id="hobby5" value="cooking">
+            <label for="hobby5">Cooking</label><br><br> 
+            <input type="checkbox" name="hobbies" id="hobby6" value="gaming">
+            <label for="hobby6">Gaming</label><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Languages Known</legend>
+            <input type="checkbox" name="languages" id="language1" value="english">
+            <label for="language1">English</label>
+            <input type="checkbox" name="languages" id="language2" value="spanish">
+            <label for="language2">Spanish</label>
+            <input type="checkbox" name="languages" id="language3" value="french">
+            <label for="language3">French</label><br><br>   
+            <input type="checkbox" name="languages" id="language4" value="german">
+            <label for="language4">German</label>
+        </fieldset>
+        <fieldset>
+            <legend style="width:auto;">Select Country</legend>
+            <select name="country" id="country">
+                <option value="">Select your country</option>
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="australia">Australia</option>
+                <option value="canada">Canada</option>
+            </select><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Enter Date and Time</legend>
+            <input type="datetime-local">
+        </fieldset>
+        <fieldset>
+            <legend style="width:auto;">Upload Your Resume</legend>
+            <input type="file" name="resume" id="resume">
+        </fieldset>
+        <fieldset>
+            <legend style="width:auto;">Additional Information</legend>
+            <textarea name="additional_info" id="additional_info"placeholder="Enter any additional information here..." minlength="50"></textarea>
+        </fieldset>
+        <button style="text-align: center;background-color: black;color: white; width: 50px;">submit</button>
+    </form>
+</body>
+</html> 
